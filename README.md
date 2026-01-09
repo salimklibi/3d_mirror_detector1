@@ -17,7 +17,7 @@
 
 ## 🚀 Quick Demo
 ```bash
-git clone https://github.com/salimklibi/3d_mirror_detector
-cd 3d_mirror_detector
+git clone https://github.com/salimklibi/3d_mirror_detector1
+cd 3d_mirror_detector1
 pip install -r requirements.txt
 streamlit run app.py  # Upload image/depth → Détection live!
