@@ -1,0 +1,13 @@
+# Data
+data/raw/*
+data/processed/*
+!data/sample/
+
+# Models/Outputs
+models/checkpoints/
+outputs/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+wandb/
